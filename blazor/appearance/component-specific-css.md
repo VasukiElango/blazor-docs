@@ -21,7 +21,7 @@ Each component stylesheet is served as a static web asset from its NuGet package
 
 ## Supported themes
 
-The following themes and dark variants are supported across all component-specific CSS packages (for example, `Syncfusion.Blazor.Grids`, `Syncfusion.Blazor.Diagram`, `Syncfusion.Blazor.BlockEditor`, and all other Syncfusion&reg; Blazor component packages):
+The following themes and dark variants are supported across all component-specific CSS packages:
 
 | Theme | Light variant | Dark / High Contrast variant |
 | --- | --- | --- |
@@ -65,22 +65,26 @@ Replace `<THEME-NAME>` with any of the supported theme identifiers listed above 
 | Diagram | `Syncfusion.Blazor.Diagram` | `_content/Syncfusion.Blazor.Diagram/<THEME-NAME>/diagram/diagram.css` |
 | Dialog | `Syncfusion.Blazor.Popups` | `_content/Syncfusion.Blazor.Popups/<THEME-NAME>/dialog/dialog.css` |
 | DocumentEditor | `Syncfusion.Blazor.WordProcessor` | `_content/Syncfusion.Blazor.WordProcessor/<THEME-NAME>/document-editor/document-editor.css` |
+| DocumentEditorContainer | `Syncfusion.Blazor.WordProcessor` | `_content/Syncfusion.Blazor.WordProcessor/<THEME-NAME>/document-editor-container/document-editor-container.css` |
 | DropDownButton | `Syncfusion.Blazor.SplitButtons` | `_content/Syncfusion.Blazor.SplitButtons/<THEME-NAME>/drop-down-button/drop-down-button.css` |
 | DropDownList | `Syncfusion.Blazor.DropDowns` | `_content/Syncfusion.Blazor.DropDowns/<THEME-NAME>/drop-down-list/drop-down-list.css` |
-| Dropdown Tree | `Syncfusion.Blazor.Navigations` | `_content/Syncfusion.Blazor.Navigations/<THEME-NAME>/drop-down-tree/drop-down-tree.css` |
+| DropDownTree | `Syncfusion.Blazor.Navigations` | `_content/Syncfusion.Blazor.Navigations/<THEME-NAME>/drop-down-tree/drop-down-tree.css` |
+| Excel Filter | `Syncfusion.Blazor.Grids` | `_content/Syncfusion.Blazor.Grids/<THEME-NAME>/excel-filter/excel-filter.css` |
 | FileManager | `Syncfusion.Blazor.FileManager` | `_content/Syncfusion.Blazor.FileManager/<THEME-NAME>/file-manager/file-manager.css` |
 | Floating Action Button | `Syncfusion.Blazor.Buttons` | `_content/Syncfusion.Blazor.Buttons/<THEME-NAME>/floating-action-button/floating-action-button.css` |
+| Form Renderer | `Syncfusion.Blazor.FormRenderer` | `_content/Syncfusion.Blazor.FormRenderer/<THEME-NAME>/form-renderer/form-renderer.css` |
 | Gantt | `Syncfusion.Blazor.Gantt` | `_content/Syncfusion.Blazor.Gantt/<THEME-NAME>/gantt/gantt.css` |
 | Grid | `Syncfusion.Blazor.Grids` | `_content/Syncfusion.Blazor.Grids/<THEME-NAME>/grid/grid.css` |
 | ImageEditor | `Syncfusion.Blazor.ImageEditor` | `_content/Syncfusion.Blazor.ImageEditor/<THEME-NAME>/image-editor/image-editor.css` |
 | Inline AI Assist | `Syncfusion.Blazor.InteractiveChat` | `_content/Syncfusion.Blazor.InteractiveChat/<THEME-NAME>/inline-ai-assist/inline-ai-assist.css` |
 | In-place Editor | `Syncfusion.Blazor.InPlaceEditor` | `_content/Syncfusion.Blazor.InPlaceEditor/<THEME-NAME>/inplace-editor/inplace-editor.css` |
+| Input | `Syncfusion.Blazor.Inputs` | `_content/Syncfusion.Blazor.Inputs/<THEME-NAME>/input/input.css` |
 | Kanban | `Syncfusion.Blazor.Kanban` | `_content/Syncfusion.Blazor.Kanban/<THEME-NAME>/kanban/kanban.css` |
 | ListBox | `Syncfusion.Blazor.DropDowns` | `_content/Syncfusion.Blazor.DropDowns/<THEME-NAME>/list-box/list-box.css` |
 | ListView | `Syncfusion.Blazor.Lists` | `_content/Syncfusion.Blazor.Lists/<THEME-NAME>/list-view/list-view.css` |
 | MaskedTextBox | `Syncfusion.Blazor.Inputs` | `_content/Syncfusion.Blazor.Inputs/<THEME-NAME>/maskedtextbox/maskedtextbox.css` |
 | Mention | `Syncfusion.Blazor.DropDowns` | `_content/Syncfusion.Blazor.DropDowns/<THEME-NAME>/mention/mention.css` |
-| Menu Bar | `Syncfusion.Blazor.Navigations` | `_content/Syncfusion.Blazor.Navigations/<THEME-NAME>/menu/menu.css` |
+| Menu | `Syncfusion.Blazor.Navigations` | `_content/Syncfusion.Blazor.Navigations/<THEME-NAME>/menu/menu.css` |
 | Message | `Syncfusion.Blazor.Notifications` | `_content/Syncfusion.Blazor.Notifications/<THEME-NAME>/message/message.css` |
 | MultiColumn ComboBox | `Syncfusion.Blazor.MultiColumnComboBox` | `_content/Syncfusion.Blazor.MultiColumnComboBox/<THEME-NAME>/multicolumn-combobox/multicolumn-combobox.css` |
 | MultiSelect | `Syncfusion.Blazor.DropDowns` | `_content/Syncfusion.Blazor.DropDowns/<THEME-NAME>/multi-select/multi-select.css` |
@@ -88,8 +92,9 @@ Replace `<THEME-NAME>` with any of the supported theme identifiers listed above 
 | OTP Input | `Syncfusion.Blazor.Inputs` | `_content/Syncfusion.Blazor.Inputs/<THEME-NAME>/otp-input/otp-input.css` |
 | Pager | `Syncfusion.Blazor.Navigations` | `_content/Syncfusion.Blazor.Navigations/<THEME-NAME>/pager/pager.css` |
 | PDF Viewer | `Syncfusion.Blazor.PdfViewer` | `_content/Syncfusion.Blazor.PdfViewer/<THEME-NAME>/pdfviewer/pdfviewer.css` |
-| Pivot Table | `Syncfusion.Blazor.PivotTable` | `_content/Syncfusion.Blazor.PivotTable/<THEME-NAME>/pivotview/pivotview.css` |
+| PivotView | `Syncfusion.Blazor.PivotTable` | `_content/Syncfusion.Blazor.PivotTable/<THEME-NAME>/pivotview/pivotview.css` |
 | Popup | `Syncfusion.Blazor.Popups` | `_content/Syncfusion.Blazor.Popups/<THEME-NAME>/popup/popup.css` |
+| Primitives | `Syncfusion.Blazor.InteractiveChat` | `_content/Syncfusion.Blazor.InteractiveChat/<THEME-NAME>/primitives/primitives.css` |
 | ProgressButton | `Syncfusion.Blazor.SplitButtons` | `_content/Syncfusion.Blazor.SplitButtons/<THEME-NAME>/progress-button/progress-button.css` |
 | QueryBuilder | `Syncfusion.Blazor.QueryBuilder` | `_content/Syncfusion.Blazor.QueryBuilder/<THEME-NAME>/query-builder/query-builder.css` |
 | RadioButton | `Syncfusion.Blazor.Buttons` | `_content/Syncfusion.Blazor.Buttons/<THEME-NAME>/radio-button/radio-button.css` |
@@ -108,6 +113,7 @@ Replace `<THEME-NAME>` with any of the supported theme identifiers listed above 
 | SplitButton | `Syncfusion.Blazor.SplitButtons` | `_content/Syncfusion.Blazor.SplitButtons/<THEME-NAME>/split-button/split-button.css` |
 | Splitter | `Syncfusion.Blazor.Layouts` | `_content/Syncfusion.Blazor.Layouts/<THEME-NAME>/splitter/splitter.css` |
 | Spreadsheet | `Syncfusion.Blazor.Spreadsheet` | `_content/Syncfusion.Blazor.Spreadsheet/<THEME-NAME>/spreadsheet/spreadsheet.css` |
+| Spreadsheet Ribbon | `Syncfusion.Blazor.Spreadsheet` | `_content/Syncfusion.Blazor.Spreadsheet/<THEME-NAME>/spreadsheet-ribbon/spreadsheet-ribbon.css` |
 | Stepper | `Syncfusion.Blazor.Navigations` | `_content/Syncfusion.Blazor.Navigations/<THEME-NAME>/stepper/stepper.css` |
 | Switch | `Syncfusion.Blazor.Buttons` | `_content/Syncfusion.Blazor.Buttons/<THEME-NAME>/switch/switch.css` |
 | Tabs | `Syncfusion.Blazor.Navigations` | `_content/Syncfusion.Blazor.Navigations/<THEME-NAME>/tab/tab.css` |
