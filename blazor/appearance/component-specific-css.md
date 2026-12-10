@@ -9,11 +9,12 @@ documentation: ug
 
 # Component-Specific CSS in Blazor Themes
 
-Syncfusion&reg; Blazor components ship their theme CSS files directly inside their respective NuGet packages. Instead of loading a centralized theme bundle, you reference only the component-specific CSS files required by your application from the corresponding NuGet package.
+Syncfusion® Blazor components include theme CSS files within their respective NuGet packages. Applications can use either the centralized theme bundle or import component-specific CSS files directly from the corresponding NuGet packages based on their requirements.
+
 
 ## Reference format
 
-Each component stylesheet is served as a static web asset from its NuGet package using the following path format:
+Each component stylesheet is exposed as a static web asset from its corresponding NuGet package. Use the following path format to reference a component stylesheet:
 
 ```html
 <link rel="stylesheet" href="_content/Syncfusion.Blazor.PackageName/styles/theme/component/component.css" />
@@ -21,7 +22,7 @@ Each component stylesheet is served as a static web asset from its NuGet package
 
 ## Supported themes
 
-The following themes and dark variants are supported across all component-specific CSS packages:
+The following themes and their dark or high-contrast variants are supported across all component-specific CSS packages:
 
 | Theme | Light variant | Dark / High Contrast variant |
 | --- | --- | --- |
@@ -33,7 +34,7 @@ The following themes and dark variants are supported across all component-specif
 
 ## Component-to-CSS reference
 
-Replace `<THEME-NAME>` with any of the supported theme identifiers listed above (for example, `fluent2`, `fluent2-dark`, `bootstrap5.3`, `bootstrap5.3-dark`, `tailwind3`, `tailwind3-dark`, `fluent2-highcontrast`, `material3`, or `material3-dark`).
+Replace with one of the supported theme identifiers listed in the preceding table (for example, fluent2, bootstrap5.3, tailwind3, or their dark and high-contrast variants).
 
 | Component | NuGet Package | Static web asset path |
 | --- | --- | --- |
@@ -130,7 +131,7 @@ Replace `<THEME-NAME>` with any of the supported theme identifiers listed above 
 
 ## Component-specific CSS references
 
-Add a `<link>` tag for each Syncfusion&reg; Blazor component used in your application.
+To load component-specific styles, add a tag for each Syncfusion® Blazor component used in your application.
 
 ### Button and Grid components
 
@@ -143,7 +144,7 @@ The following example references the **Button** and **Grid** component styleshee
 
 ## Where to reference the styles
 
-Add the component-specific `<link>` tags to the `<head>` section of your application's host file:
+Add the required component-specific tags to the section of your Blazor application's host file:
 
 * **Blazor Web App** (Server, WebAssembly, or Auto render modes): **`~/Components/App.razor`**
 * **Blazor WebAssembly standalone app**: **`~/wwwroot/index.html`**
@@ -165,4 +166,4 @@ Add the component-specific `<link>` tags to the `<head>` section of your applica
 </html>
 ```
 
-Ensure that `UseStaticFiles()` is called in `~/Program.cs` for a **Blazor Web App** server project so static web assets from NuGet packages are served. A standalone **Blazor WebAssembly** app does not require server-side middleware configuration.
+For a Blazor Web App, ensure that UseStaticFiles() is configured in the server project's Program.cs file so that static web assets from NuGet packages can be served. This configuration is not required for a standalone Blazor WebAssembly app.
